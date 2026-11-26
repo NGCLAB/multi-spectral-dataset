@@ -1,5 +1,7 @@
 # Dataset sequences
 
+> The data is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free for non-commercial use with citation; commercial use requires a separate license. See [License](README.md#license).
+
 ## Naming
 
 We provide several types of sequences for evaluating the multi-spectral nvigation systems. The naming is explained below. The key words have been bolded.

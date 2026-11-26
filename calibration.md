@@ -1,5 +1,7 @@
 ## Calibration Data
 
+> The data is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free for non-commercial use with citation; commercial use requires a separate license. See [License](README.md#license).
+
 [Download link（Baidu Pan）](https://pan.baidu.com/s/1DSh0r_CxN8FoRVxf-V5uUg)(pyue)
 
 [Download link (Google Drive)](https://drive.google.com/drive/folders/1SfSF41MrJh7cKeeh61qrQMLVDtbV3iuQ?usp=sharing)

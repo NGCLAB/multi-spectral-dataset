@@ -1,4 +1,7 @@
 
+
+> The data is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free for non-commercial use with citation; commercial use requires a separate license. See [License](../README.md#license).
+
 # Thermal Inertial SLAM Experiment data
 
 # Sensor Setup

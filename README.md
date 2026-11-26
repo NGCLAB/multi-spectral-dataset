@@ -1,5 +1,7 @@
 # <img src="images/ngc.png" width="20" /> Multi-Spectral Dataset
 
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+
 ## Abstract
 
 <div align="center">
@@ -88,9 +90,33 @@ We develop the required tools for the pipe-line to evaluate the multi-spectral n
 <img src="images/pipline.png" width="600" />
 </div>
 
+## License
+
+The Multi-Spectral Dataset, including the sequences and calibration data linked from [data.md](data.md) and [calibration.md](calibration.md), the thermal-inertial experiment data linked from [VTI/TI.md](VTI/TI.md), and the images and documentation in this repository, is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). The full license text is in [LICENSE](LICENSE).
+
+* **Non-commercial use** (research, teaching, personal study) is free, provided you give appropriate credit by citing the paper below.
+* **Commercial use**, including training models for commercial products or services, is not covered by this license. Please contact us (see [Contact](#contact)) for a separate commercial license.
+
+The evaluation tool and bag extractor are hosted in separate repositories and are not covered by this license.
+
+## Citation
+
+If you use this dataset in your work, please cite:
+
+```bibtex
+@inproceedings{dai2021multispectral,
+  title     = {A Multi-spectral Dataset for Evaluating Motion Estimation Systems},
+  author    = {Dai, Weichen and Zhang, Yu and Chen, Shenzhou and Sun, Donglei and Kong, Da},
+  booktitle = {2021 IEEE International Conference on Robotics and Automation (ICRA)},
+  pages     = {5560--5566},
+  year      = {2021},
+  doi       = {10.1109/ICRA48506.2021.9561906}
+}
+```
+
 ## Contact
 
-Email us if you have any questions about the dataset. You can also create issues on the related repositories.
+Email us if you have any questions about the dataset or about commercial licensing. You can also create issues on the related repositories.
 
 Yu Zhang - (zhangyu80 [at] zju [dot] edu [dot] cn)
 
